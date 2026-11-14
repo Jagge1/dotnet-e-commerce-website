@@ -1,9 +1,10 @@
-import StoreLayout from './layouts/StoreLayout'
+import StoreLayout from './layout/StoreLayout'
+import HomePage from './pages/HomePage'
 
 export default function App() {
   return (
     <StoreLayout>
-      <h1>Products</h1>
+      <HomePage />
     </StoreLayout>
   )
 }
