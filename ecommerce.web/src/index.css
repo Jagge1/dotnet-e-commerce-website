@@ -1,7 +1,12 @@
 :root {
+    --color-background: #faf8f5;
+    --color-surface: #efe8df;
+    --color-primary: #422619;
+    --color-accent: #a77b5a;
+    --color-detail: #78815b;
     font-family: system-ui, sans-serif;
-    color: #26231e;
-    background: #f8f5ef;
+    color: var(--color-primary);
+    background: var(--color-background);
 }
 
 body {
@@ -14,22 +19,10 @@ body {
     flex-direction: column;
 }
 
-.store-header,
 .store-footer {
     padding: 1.25rem clamp(1rem, 5vw, 4rem);
     background: #fffdf8;
 }
-
-.store-header {
-    border-bottom: 1px solid #e3ddd2;
-}
-
-    .store-header a {
-        color: inherit;
-        font-family: Georgia, serif;
-        font-size: 1.75rem;
-        text-decoration: none;
-    }
 
 .store-main {
     flex: 1;
@@ -41,17 +34,14 @@ body {
 .store-footer {
     border-top: 1px solid #e3ddd2;
 }
-.store-header-inner {
-    max-width: 72rem;
-    margin-inline: auto;
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-}
-
-.store-brand {
-    color: inherit;
-    font-size: 1.75rem;
-    font-weight: 700;
-    text-decoration: none;
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
 }
