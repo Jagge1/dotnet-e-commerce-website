@@ -8,9 +8,9 @@ namespace Ecommerce.Api.Endpoints
         {
             var group = app.MapGroup("/api/products").WithTags("products");
 
-            group.MapGet("", async (ProductService productService, CancellationToken cancellationToken) =>
+            group.MapGet("", async (ProductService productService, CancellationToken cancellationToken, string? category) =>
             {
-                var products = await productService.GetAllProductsAsync(cancellationToken);
+                var products = await productService.GetAllProductsAsync(category, cancellationToken);
                 return Results.Ok(products);
             });   
         
