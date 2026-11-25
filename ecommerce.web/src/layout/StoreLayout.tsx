@@ -1,15 +1,13 @@
-import type { ReactNode } from 'react'
+import { Outlet } from 'react-router'
 import Header from './Header'
 
-type StoreLayoutProps = {
-  children: ReactNode
-}
-
-export default function StoreLayout({ children }: StoreLayoutProps) {
+export default function StoreLayout() {
   return (
     <>
       <Header />
-      <main className="store-main">{children}</main>
+      <main className="store-main">
+        <Outlet />
+      </main>
     </>
   )
 }
