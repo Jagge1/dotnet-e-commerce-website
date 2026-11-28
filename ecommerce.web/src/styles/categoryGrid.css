@@ -11,7 +11,23 @@
   color: var(--color-primary, #422619);
 }
 
-.category-card-image,
+.category-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 0.5rem;
+}
+
+.category-card-link:hover .category-card-image {
+  transform: scale(1.06);
+}
+
+.category-card-link:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+.category-card-media,
 .category-card-placeholder {
   display: block;
   width: 100%;
@@ -19,8 +35,16 @@
   border-radius: 0.5rem;
 }
 
+.category-card-media {
+  overflow: hidden;
+}
+
 .category-card-image {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  transition: transform 250ms ease;
 }
 
 .category-card-placeholder {
