@@ -6,5 +6,12 @@ export default defineConfig({
     plugins: [plugin()],
     server: {
         port: 53236,
+        proxy: {
+            '/api': {
+                target: 'https://localhost:7167',
+                changeOrigin: true,
+                secure: false,
+            },
+        },
     }
 })
