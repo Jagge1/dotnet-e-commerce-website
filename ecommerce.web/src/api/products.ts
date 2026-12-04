@@ -8,7 +8,7 @@ export async function getProducts(
     const response = await fetch(`/api/products?${parameters}`)
 
     if (!response.ok) {
-        throw new Error('Kunde inte hämta produkterna.')
+        throw new Error('Could not fetch products.')
     }
 
     const products: Product[] = await response.json()

@@ -1,0 +1,42 @@
+.products-title {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 2rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-card {
+  cursor: pointer;
+}
+
+.product-card-image,
+.product-card-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+}
+
+.product-card-image {
+  object-fit: contain;
+}
+
+.product-card-title {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.product-card-placeholder {
+  display: grid;
+  place-items: center;
+}
